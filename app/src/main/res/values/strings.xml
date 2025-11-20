@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Logbook2</string>
+    <string name="back_button_text">Back</string>
+    <string name="forward_button_text">Forward</string>
+    <string name="image_display_description">Displays the current image</string>
+</resources>
